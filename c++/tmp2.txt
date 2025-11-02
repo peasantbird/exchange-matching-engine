@@ -1,0 +1,6 @@
+extrabig
+
+Engine stdout: B 156001 DAGSzO 433 15 2474595264627051
+Engine stdout: B 78001 SAGFzG 432 12 2474595264998718
+Engine stdout: S 30001 FAGOZ 180 4 2474595265031101
+Timed out while waiting for engine stdout
